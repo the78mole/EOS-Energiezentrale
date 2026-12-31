@@ -1,0 +1,16 @@
+# Settings for the reviews of this repository by ClawDigger.
+# The service only reads them from the target branch. What is missing here follows the installation.
+# All settings: https://github.com/the78mole/ClawDiggerTunnelVision/blob/main/clawdigger/clawdigger_default.yml
+
+# Added to the generated files that ClawDigger always leaves out, such as package-lock.json.
+ignore:
+  - "tests/fixtures/**/*.json"                # recorded answers and profiles of EOS
+  - ".semgrep/rules/*.py"                     # insecure on purpose, they test the rules next to them
+  - ".semgrep/rules/*.js"
+  - "docs/redesign/*.html"                    # click dummy with example values
+
+# Remarks never block. DIP, OCP, IRD and COMP fit the ports and adapters in energy/ and its plugins.
+# Left out are principles that mostly give remarks about style here: FCOI, IOSP, ISP, TDA, LOD.
+clean_code:
+  enabled: true
+  principles: [DRY, KISS, BOO, RCA, SLA, SRP, SOC, SCC, DIP, LSP, POLA, IHP, OCP, IRD, YAGNI, COMP]
